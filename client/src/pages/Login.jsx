@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import axios from 'axios';
+import { useNavigate, Link } from 'react-router-dom';
 import { LogIn, User, Lock, ShieldCheck } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { API_URL } from '../config';
